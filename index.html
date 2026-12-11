@@ -118,7 +118,7 @@
 
         <div class="hero__visual">
           <figure class="hero__photo slant" data-hero-photo>
-            <img data-img="hero-aeroporto" data-hero-img data-eager sizes="(max-width: 900px) 92vw, 48vw" alt="Viajante observa um avião pela janela do aeroporto ao amanhecer">
+            <img data-img="hero-lago" data-hero-img data-eager sizes="(max-width: 980px) 92vw, 560px" alt="Viajantes em um barco a remo no lago turquesa de Braies, cercado pelas montanhas das Dolomitas">
           </figure>
 
           <svg class="hero__route" viewBox="0 0 520 84" aria-hidden="true">
@@ -166,14 +166,14 @@
     </section>
 
     <!-- ============ QUEM SOMOS + GRUPO SB ============ -->
-    <section class="about" id="quem-somos">
+    <section class="about has-orn" id="quem-somos">
+      <!--orn:gancho class="orn--about"-->
       <div class="wrap about__grid">
         <div class="about__visual" data-reveal>
-          <div class="about__halo" aria-hidden="true"></div>
           <div class="about__ring" aria-hidden="true"></div>
           <img class="about__people" data-img="socios" sizes="(max-width: 900px) 80vw, 520px" alt="Damile e Vitor, da HPB Viagens, de braços cruzados e sorrindo">
-          <span class="name-tag name-tag--a"><b>Damile</b><span>HPB Viagens</span></span>
-          <span class="name-tag name-tag--b"><b>Vitor</b><span>HPB Viagens</span></span>
+          <span class="name-tag name-tag--a"><b>Damile</b><span>Diretora Executiva · HPB Viagens</span></span>
+          <span class="name-tag name-tag--b"><b>Vitor</b><span>CEO · Grupo SB Travel</span></span>
         </div>
 
         <div class="about__copy">
@@ -194,12 +194,40 @@
     </section>
 
     <!-- ============ PROPÓSITO ============ -->
-    <section class="purpose" id="proposito">
-      <div class="wrap">
-        <p class="kicker kicker--light">Propósito</p>
-        <p class="purpose__text" data-fill>
-          Acreditamos que experiências bem construídas vão além do momento vivido. Elas <em>fortalecem relações</em>, <em>posicionam marcas</em> e <em>criam conexões duradouras.</em> Por isso, cada projeto é pensado com intenção, estratégia e atenção aos detalhes que realmente fazem diferença.
-        </p>
+    <section class="purpose" id="proposito" data-purpose>
+      <div class="purpose__pin">
+        <div class="wrap purpose__grid">
+          <div class="purpose__copy">
+            <p class="kicker kicker--light">Propósito</p>
+            <p class="purpose__lede">Acreditamos que experiências bem construídas <b>vão além do momento vivido.</b> Elas…</p>
+            <ol class="purpose__list">
+              <li class="is-on">
+                <span class="purpose__n">01</span><span class="purpose__w">fortalecem relações,</span>
+                <figure class="purpose__thumb"><img data-img="italia-2" sizes="92vw" alt="Grupo HPB reunido em frente ao Duomo de Milão"></figure>
+              </li>
+              <li>
+                <span class="purpose__n">02</span><span class="purpose__w">posicionam marcas</span>
+                <figure class="purpose__thumb"><img data-img="apae-3" sizes="92vw" alt="Balcão de atendimento da HPB no Congresso Nacional das APAEs"></figure>
+              </li>
+              <li>
+                <span class="purpose__n">03</span><span class="purpose__w">e criam conexões duradouras.</span>
+                <figure class="purpose__thumb"><img data-img="franca-1" sizes="92vw" alt="Grupo HPB diante dos portões dourados do Palácio de Versalhes"></figure>
+              </li>
+            </ol>
+            <p class="purpose__close">Por isso, cada projeto é pensado com <b>intenção, estratégia e atenção aos detalhes</b> que realmente fazem diferença.</p>
+          </div>
+          <div class="purpose__stage" aria-hidden="true">
+            <figure class="purpose__frame slant">
+              <img class="is-on" data-img="italia-2" sizes="(max-width: 1400px) 44vw, 600px" alt="">
+              <img data-img="apae-3" sizes="(max-width: 1400px) 44vw, 600px" alt="">
+              <img data-img="franca-1" sizes="(max-width: 1400px) 44vw, 600px" alt="" style="object-position: 70% 50%">
+            </figure>
+            <div class="purpose__meta">
+              <p class="purpose__cap" data-purpose-cap>Itália · grupo HPB em Milão</p>
+              <span class="purpose__bar"><span data-purpose-bar></span></span>
+            </div>
+          </div>
+        </div>
       </div>
       <span class="purpose__star" aria-hidden="true"><!--svg:star--></span>
     </section>
@@ -251,6 +279,7 @@
               <!--svg:hpb-viagens class="front__logo"-->
               <h3>Turismo de experiência</h3>
               <p>O turismo de experiência vai além do destino. É sobre como cada etapa da viagem é pensada — desde a escolha do voo até as vivências no destino. Na HPB, cada roteiro é construído de forma personalizada, com curadoria criteriosa e planejamento estratégico, garantindo uma experiência fluida, bem executada e alinhada ao perfil de cada cliente.</p>
+              <ul class="front__tags"><li>Roteiros personalizados</li><li>Hospedagens selecionadas</li><li>Passeios e experiências</li><li>Aéreo, transfer e seguro</li></ul>
               <a class="link-arrow" data-wa="Olá, equipe HPB! Quero planejar uma viagem de experiência.">Planejar minha viagem <!--icon:arrow-up-right--></a>
             </div>
             <figure class="front__media"><img data-img="turismo" sizes="(max-width: 900px) 90vw, 560px" alt="Deck de iate com espreguiçadeiras e vista para o mar"></figure>
@@ -262,6 +291,7 @@
               <img class="front__logo front__logo--img" src="/brand/hpb-eventos.webp" width="640" height="302" alt="HPB Eventos" loading="lazy">
               <h3>Eventos corporativos</h3>
               <p>Planejamento, produção e execução de eventos corporativos, encontros e convenções. Atuamos de forma estratégica, conectando experiência, conteúdo e objetivo, para criar eventos que fortalecem o posicionamento de marca, engajam participantes e geram resultados consistentes.</p>
+              <ul class="front__tags"><li>Produção e cenografia</li><li>Locação de espaços</li><li>A&amp;B e atrações</li><li>Audiovisual e staff</li></ul>
               <a class="link-arrow" data-wa="Olá, equipe HPB! Gostaria de conversar sobre um evento corporativo.">Conte seu evento <!--icon:arrow-up-right--></a>
             </div>
             <figure class="front__media"><img data-img="eventos" sizes="(max-width: 900px) 90vw, 560px" alt="Palestrante conduz um evento corporativo para uma plateia"></figure>
@@ -273,6 +303,7 @@
               <img class="front__logo front__logo--img" src="/brand/hpb-incentivos.webp" width="640" height="316" alt="HPB Incentivos" loading="lazy">
               <h3>Viagens de incentivo</h3>
               <p>Desenvolvimento de campanhas de incentivo nacionais e internacionais, estruturadas de ponta a ponta. Cada projeto é pensado como uma ferramenta estratégica de engajamento, reconhecimento e relacionamento, com planejamento, curadoria e execução alinhados aos objetivos da empresa.</p>
+              <ul class="front__tags"><li>Nacionais e internacionais</li><li>Engajamento e reconhecimento</li><li>Gestão de ponta a ponta</li><li>Curadoria de experiências</li></ul>
               <a class="link-arrow" data-wa="Olá, equipe HPB! Quero estruturar uma campanha de incentivo.">Estruturar uma campanha <!--icon:arrow-up-right--></a>
             </div>
             <figure class="front__media"><img data-img="incentivos" sizes="(max-width: 900px) 90vw, 560px" alt="Grupo de viajantes recebido por guia em um passeio de incentivo"></figure>
@@ -284,6 +315,7 @@
               <!--svg:collection-logo class="front__logo front__logo--col"-->
               <h3>A linha premium do turismo de experiência</h3>
               <p>Para quem busca um nível mais elevado de personalização: experiências de alto padrão com foco em conforto, privacidade e excelência em cada detalhe — roteiros autorais e atendimento com perfil concierge.</p>
+              <ul class="front__tags front__tags--col"><li>Roteiros autorais</li><li>Concierge</li><li>Privacidade</li><li>Hospedagens de alto padrão</li></ul>
               <a class="btn btn--gold" href="/collection/" data-portal="dark"><span class="btn__star"><!--svg:star--></span> Entrar na Collection</a>
             </div>
             <figure class="front__media"><img data-img="piscina" sizes="(max-width: 900px) 90vw, 560px" alt="Piscina de borda infinita em meio à vegetação tropical"></figure>
@@ -303,14 +335,14 @@
           <figure class="diff__photo slant slant--rev" data-reveal="clip"><img data-img="planejamento" sizes="(max-width: 900px) 60vw, 300px" alt="Planejamento de roteiro com mapas e notebook"></figure>
         </div>
         <ol class="diff__grid" data-stagger="60">
-          <li data-reveal><span class="diff__ico"><!--icon:message-circle-heart--></span><span class="diff__n">01</span><p>Atendimento consultivo e personalizado</p></li>
-          <li data-reveal><span class="diff__ico"><!--icon:compass--></span><span class="diff__n">02</span><p>Curadoria especializada de experiências</p></li>
-          <li data-reveal><span class="diff__ico"><!--icon:route--></span><span class="diff__n">03</span><p>Planejamento estratégico e execução integrada</p></li>
-          <li data-reveal><span class="diff__ico"><!--icon:concierge-bell--></span><span class="diff__n">04</span><p>Atendimento premium e suporte completo</p></li>
-          <li data-reveal><span class="diff__ico"><!--icon:map-pinned--></span><span class="diff__n">05</span><p>Gestão completa da jornada do cliente</p></li>
-          <li data-reveal><span class="diff__ico"><!--icon:network--></span><span class="diff__n">06</span><p>Conexão com o Grupo SB Travel</p></li>
-          <li data-reveal><span class="diff__ico"><!--icon:user-round-check--></span><span class="diff__n">07</span><p>Experiências alinhadas ao perfil de cada cliente</p></li>
-          <li data-reveal><span class="diff__ico"><!--icon:list-checks--></span><span class="diff__n">08</span><p>Organização, praticidade e excelência operacional</p></li>
+          <li data-reveal><span class="diff__top"><span class="diff__ico"><!--icon:message-circle-heart--></span><span class="diff__n">01</span></span><p>Atendimento consultivo e personalizado</p></li>
+          <li data-reveal><span class="diff__top"><span class="diff__ico"><!--icon:compass--></span><span class="diff__n">02</span></span><p>Curadoria especializada de experiências</p></li>
+          <li data-reveal><span class="diff__top"><span class="diff__ico"><!--icon:route--></span><span class="diff__n">03</span></span><p>Planejamento estratégico e execução integrada</p></li>
+          <li data-reveal><span class="diff__top"><span class="diff__ico"><!--icon:concierge-bell--></span><span class="diff__n">04</span></span><p>Atendimento premium e suporte completo</p></li>
+          <li data-reveal><span class="diff__top"><span class="diff__ico"><!--icon:map-pinned--></span><span class="diff__n">05</span></span><p>Gestão completa da jornada do cliente</p></li>
+          <li data-reveal><span class="diff__top"><span class="diff__ico"><!--icon:network--></span><span class="diff__n">06</span></span><p>Conexão com o Grupo SB Travel</p></li>
+          <li data-reveal><span class="diff__top"><span class="diff__ico"><!--icon:user-round-check--></span><span class="diff__n">07</span></span><p>Experiências alinhadas ao perfil de cada cliente</p></li>
+          <li data-reveal><span class="diff__top"><span class="diff__ico"><!--icon:list-checks--></span><span class="diff__n">08</span></span><p>Organização, praticidade e excelência operacional</p></li>
         </ol>
       </div>
     </section>
@@ -489,15 +521,13 @@
     <!-- ============ CASES ============ -->
     <section class="cases" id="cases">
       <div class="wrap">
-        <div class="section-head section-head--split">
-          <div>
-            <p class="kicker" data-reveal>Cases de sucesso</p>
-            <h2 class="h2" data-reveal><span class="t-thin">Projetos que vão</span> <span class="t-bold">além da execução.</span></h2>
-          </div>
-          <p class="section-head__aside" data-reveal>Experiências desenvolvidas com planejamento, curadoria e atenção aos detalhes — alinhadas ao perfil do cliente e aos objetivos de cada demanda.</p>
-        </div>
-
         <div class="cases__ui" data-cases>
+          <div class="cases__side">
+            <div class="cases__head">
+              <p class="kicker" data-reveal>Cases de sucesso</p>
+              <h2 class="h2" data-reveal><span class="t-thin">Projetos que vão</span> <span class="t-bold">além da execução.</span></h2>
+              <p class="cases__lede" data-reveal>Experiências desenvolvidas com planejamento, curadoria e atenção aos detalhes — alinhadas ao perfil do cliente e aos objetivos de cada demanda.</p>
+            </div>
           <div class="cases__tabs" role="tablist" aria-label="Cases">
             <button role="tab" aria-selected="true" aria-controls="case-westin" id="ct-westin"><span class="cases__no">01</span><span class="cases__name">The Westin Porto de Galinhas</span><span class="cases__tag">Resort all inclusive</span></button>
             <button role="tab" aria-selected="false" aria-controls="case-italia" id="ct-italia" tabindex="-1"><span class="cases__no">02</span><span class="cases__name">Itália</span><span class="cases__tag">Experiência internacional</span></button>
@@ -505,14 +535,14 @@
             <button role="tab" aria-selected="false" aria-controls="case-franca" id="ct-franca" tabindex="-1"><span class="cases__no">04</span><span class="cases__name">França</span><span class="cases__tag">Experiência personalizada</span></button>
             <button role="tab" aria-selected="false" aria-controls="case-apae" id="ct-apae" tabindex="-1"><span class="cases__no">05</span><span class="cases__name">Congresso Nacional das APAEs</span><span class="cases__tag">Agência oficial de turismo</span></button>
           </div>
+          </div>
 
           <div class="cases__stage">
             <article class="case is-active" id="case-westin" role="tabpanel" aria-labelledby="ct-westin">
-              <div class="case__mosaic case__mosaic--4">
-                <img data-img="westin-4" sizes="(max-width: 900px) 46vw, 340px" alt="Grupo na praia em Porto de Galinhas">
-                <img data-img="westin-2" sizes="(max-width: 900px) 46vw, 260px" alt="Jantar do grupo no resort">
-                <img data-img="westin-3" sizes="(max-width: 900px) 46vw, 260px" alt="Almoço à beira-mar no resort">
-                <img data-img="westin-1" sizes="(max-width: 900px) 46vw, 260px" alt="Passeio de buggy em Porto de Galinhas">
+              <div class="case__mosaic case__mosaic--cols">
+                <img data-img="westin-4" sizes="(max-width: 900px) 46vw, 260px" alt="Viajantes no jardim do resort, de frente para o mar de Porto de Galinhas" style="object-position: 50% 60%">
+                <img data-img="westin-2" sizes="(max-width: 900px) 46vw, 260px" alt="Jantar do grupo no restaurante do resort" style="object-position: 50% 70%">
+                <img data-img="westin-3" sizes="(max-width: 900px) 46vw, 260px" alt="Almoço do grupo à beira-mar no resort" style="object-position: 50% 62%">
               </div>
               <div class="case__text">
                 <h3>Viagem para o resort all inclusive The Westin Porto de Galinhas</h3>
@@ -534,10 +564,10 @@
 
             <article class="case" id="case-veneza" role="tabpanel" aria-labelledby="ct-veneza" hidden>
               <div class="case__mosaic case__mosaic--4">
-                <img data-img="veneza-1" sizes="(max-width: 900px) 92vw, 520px" alt="Grupo HPB reunido em Veneza">
+                <img data-img="veneza-4" sizes="(max-width: 900px) 92vw, 340px" alt="Gôndola em canal estreito de Veneza">
                 <img data-img="veneza-2" sizes="(max-width: 900px) 46vw, 260px" alt="Grande Canal de Veneza com gôndolas">
                 <img data-img="veneza-3" sizes="(max-width: 900px) 46vw, 260px" alt="Ponte de Rialto, em Veneza">
-                <img data-img="veneza-4" sizes="(max-width: 900px) 46vw, 260px" alt="Gôndola em canal estreito de Veneza">
+                <img data-img="veneza-1" sizes="(max-width: 900px) 92vw, 520px" alt="Grupo HPB reunido em Veneza">
               </div>
               <div class="case__text">
                 <h3>Veneza — um grupo entre canais</h3>
@@ -547,7 +577,7 @@
 
             <article class="case" id="case-franca" role="tabpanel" aria-labelledby="ct-franca" hidden>
               <div class="case__mosaic case__mosaic--3">
-                <img data-img="franca-1" sizes="(max-width: 900px) 92vw, 520px" alt="Grupo diante dos portões dourados do Palácio de Versalhes">
+                <img data-img="franca-1" sizes="(max-width: 900px) 92vw, 520px" alt="Grupo diante dos portões dourados do Palácio de Versalhes" style="object-position: 72% 50%">
                 <img data-img="franca-2" sizes="(max-width: 900px) 46vw, 260px" alt="Capela Real do Palácio de Versalhes">
                 <img data-img="franca-3" sizes="(max-width: 900px) 46vw, 260px" alt="Teto pintado em salão de Versalhes">
               </div>
@@ -559,10 +589,10 @@
 
             <article class="case" id="case-apae" role="tabpanel" aria-labelledby="ct-apae" hidden>
               <div class="case__mosaic case__mosaic--4">
-                <img data-img="apae-1" sizes="(max-width: 900px) 46vw, 300px" alt="Equipe HPB com participantes vestidos de baianas no congresso">
-                <img data-img="apae-4" sizes="(max-width: 900px) 46vw, 260px" alt="Equipe HPB com organizadores do congresso">
-                <img data-img="apae-3" sizes="(max-width: 900px) 46vw, 260px" alt="Balcão de atendimento da HPB no congresso">
-                <img data-img="apae-2" sizes="(max-width: 900px) 46vw, 260px" alt="Equipe HPB e organização do congresso">
+                <img data-img="apae-1" sizes="(max-width: 900px) 92vw, 340px" alt="Equipe HPB com participantes vestidos de baianas no congresso" style="object-position: 50% 30%">
+                <img data-img="apae-4" sizes="(max-width: 900px) 46vw, 260px" alt="Equipe HPB com organizadores do congresso" style="object-position: 50% 22%">
+                <img data-img="apae-2" sizes="(max-width: 900px) 46vw, 260px" alt="Equipe HPB e organização do congresso" style="object-position: 50% 18%">
+                <img data-img="apae-3" sizes="(max-width: 900px) 92vw, 520px" alt="Balcão de atendimento da HPB no congresso">
               </div>
               <div class="case__text">
                 <h3>XXVIII Congresso Nacional das APAEs</h3>
@@ -574,21 +604,105 @@
       </div>
     </section>
 
-    <!-- ============ DEPOIMENTO + MANIFESTO ============ -->
-    <section class="voice">
-      <div class="wrap voice__grid">
-        <figure class="quote" data-reveal>
-          <svg class="quote__mark" viewBox="0 0 66 48" aria-hidden="true"><g transform="matrix(-1 0 0 1 66 0)"><path d="M13 48a13 13 0 1 1 0-26c.9 0 1.7.1 2.5.2C14.2 14.6 9 8.6 2.4 5.6L4.6.4C16.6 4.8 26 15.4 26 31.6V35a13 13 0 0 1-13 13Z"/><path transform="translate(38 0)" d="M13 48a13 13 0 1 1 0-26c.9 0 1.7.1 2.5.2C14.2 14.6 9 8.6 2.4 5.6L4.6.4C16.6 4.8 26 15.4 26 31.6V35a13 13 0 0 1-13 13Z"/></g></svg>
-          <blockquote>Vocês têm uma entrega muito diferenciada […] estou muito feliz e obrigada pelas dicas do roteiro também.</blockquote>
-          <figcaption><b>Wei Abade</b><span>Salvador · BA</span></figcaption>
-        </figure>
+    <!-- ============ AVALIAÇÕES ============ -->
+    <!-- Avaliações de exemplo para o projeto: substituir pelas avaliações reais dos clientes antes da publicação no domínio oficial. -->
+    <section class="voices has-orn" id="avaliacoes">
+      <!--orn:faixa class="orn--voices"-->
+      <div class="wrap">
+        <div class="section-head voices__head">
+          <p class="kicker" data-reveal>Avaliações</p>
+          <h2 class="h2" data-reveal><span class="t-thin">Quem viaja com a HPB</span> <span class="t-bold">volta contando.</span></h2>
+        </div>
+      </div>
+      <div class="marquee" data-marquee aria-label="Avaliações de clientes da HPB">
+        <div class="marquee__track" data-marquee-track>
+          <figure class="rv">
+            <div class="rv__top"><svg class="rv__stars" viewBox="0 0 108 20" role="img" aria-label="5 de 5 estrelas"><g transform="translate(0 0)"><path d="M10 1.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.5 7.7l5.9-.9z"/></g><g transform="translate(22 0)"><path d="M10 1.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.5 7.7l5.9-.9z"/></g><g transform="translate(44 0)"><path d="M10 1.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.5 7.7l5.9-.9z"/></g><g transform="translate(66 0)"><path d="M10 1.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.5 7.7l5.9-.9z"/></g><g transform="translate(88 0)"><path d="M10 1.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.5 7.7l5.9-.9z"/></g></svg><span class="rv__trip">Viagem de lazer</span></div>
+            <blockquote>Vocês têm uma entrega muito diferenciada […] estou muito feliz e obrigada pelas dicas do roteiro também.</blockquote>
+            <figcaption><span class="rv__av" aria-hidden="true">WA</span><span class="rv__who"><b>Wei Abade</b><span>Salvador – BA</span></span></figcaption>
+          </figure>
+          <figure class="rv rv--navy">
+            <div class="rv__top"><svg class="rv__stars" viewBox="0 0 108 20" role="img" aria-label="5 de 5 estrelas"><g transform="translate(0 0)"><path d="M10 1.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.5 7.7l5.9-.9z"/></g><g transform="translate(22 0)"><path d="M10 1.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.5 7.7l5.9-.9z"/></g><g transform="translate(44 0)"><path d="M10 1.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.5 7.7l5.9-.9z"/></g><g transform="translate(66 0)"><path d="M10 1.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.5 7.7l5.9-.9z"/></g><g transform="translate(88 0)"><path d="M10 1.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.5 7.7l5.9-.9z"/></g></svg><span class="rv__trip">Lua de mel · Maldivas</span></div>
+            <blockquote>Cada detalhe da nossa lua de mel foi pensado com carinho, do hidroavião à villa sobre o mar. A gente só precisou aproveitar.</blockquote>
+            <figcaption><span class="rv__av" aria-hidden="true">MC</span><span class="rv__who"><b>Mariana C.</b><span>Salvador – BA</span></span></figcaption>
+          </figure>
+          <figure class="rv">
+            <div class="rv__top"><svg class="rv__stars" viewBox="0 0 108 20" role="img" aria-label="5 de 5 estrelas"><g transform="translate(0 0)"><path d="M10 1.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.5 7.7l5.9-.9z"/></g><g transform="translate(22 0)"><path d="M10 1.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.5 7.7l5.9-.9z"/></g><g transform="translate(44 0)"><path d="M10 1.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.5 7.7l5.9-.9z"/></g><g transform="translate(66 0)"><path d="M10 1.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.5 7.7l5.9-.9z"/></g><g transform="translate(88 0)"><path d="M10 1.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.5 7.7l5.9-.9z"/></g></svg><span class="rv__trip">Família · Porto de Galinhas</span></div>
+            <blockquote>Levamos três gerações da família e ninguém precisou se preocupar com nada. Transfer, quartos e o passeio a Maragogi: tudo redondo.</blockquote>
+            <figcaption><span class="rv__av" aria-hidden="true">RM</span><span class="rv__who"><b>Ricardo M.</b><span>Feira de Santana – BA</span></span></figcaption>
+          </figure>
+          <figure class="rv">
+            <div class="rv__top"><svg class="rv__stars" viewBox="0 0 108 20" role="img" aria-label="5 de 5 estrelas"><g transform="translate(0 0)"><path d="M10 1.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.5 7.7l5.9-.9z"/></g><g transform="translate(22 0)"><path d="M10 1.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.5 7.7l5.9-.9z"/></g><g transform="translate(44 0)"><path d="M10 1.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.5 7.7l5.9-.9z"/></g><g transform="translate(66 0)"><path d="M10 1.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.5 7.7l5.9-.9z"/></g><g transform="translate(88 0)"><path d="M10 1.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.5 7.7l5.9-.9z"/></g></svg><span class="rv__trip">Viagem de incentivo</span></div>
+            <blockquote>A viagem de incentivo virou assunto na empresa por meses. A HPB entendeu o nosso objetivo e transformou em experiência.</blockquote>
+            <figcaption><span class="rv__av" aria-hidden="true">JP</span><span class="rv__who"><b>Juliana P.</b><span>Diretora de RH · Salvador – BA</span></span></figcaption>
+          </figure>
+          <figure class="rv rv--sky">
+            <div class="rv__top"><svg class="rv__stars" viewBox="0 0 108 20" role="img" aria-label="5 de 5 estrelas"><g transform="translate(0 0)"><path d="M10 1.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.5 7.7l5.9-.9z"/></g><g transform="translate(22 0)"><path d="M10 1.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.5 7.7l5.9-.9z"/></g><g transform="translate(44 0)"><path d="M10 1.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.5 7.7l5.9-.9z"/></g><g transform="translate(66 0)"><path d="M10 1.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.5 7.7l5.9-.9z"/></g><g transform="translate(88 0)"><path d="M10 1.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.5 7.7l5.9-.9z"/></g></svg><span class="rv__trip">Casal · Itália</span></div>
+            <blockquote>Roteiro na medida certa: tempo para conhecer e tempo para viver. As indicações de restaurantes em Roma foram um presente à parte.</blockquote>
+            <figcaption><span class="rv__av" aria-hidden="true">FP</span><span class="rv__who"><b>Fernanda e Paulo</b><span>Lauro de Freitas – BA</span></span></figcaption>
+          </figure>
+          <figure class="rv">
+            <div class="rv__top"><svg class="rv__stars" viewBox="0 0 108 20" role="img" aria-label="5 de 5 estrelas"><g transform="translate(0 0)"><path d="M10 1.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.5 7.7l5.9-.9z"/></g><g transform="translate(22 0)"><path d="M10 1.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.5 7.7l5.9-.9z"/></g><g transform="translate(44 0)"><path d="M10 1.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.5 7.7l5.9-.9z"/></g><g transform="translate(66 0)"><path d="M10 1.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.5 7.7l5.9-.9z"/></g><g transform="translate(88 0)"><path d="M10 1.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.5 7.7l5.9-.9z"/></g></svg><span class="rv__trip">Paris e Versalhes</span></div>
+            <blockquote>Atendimento rápido antes e durante a viagem. Quando o voo atrasou, o transfer já tinha sido remarcado antes de eu pedir.</blockquote>
+            <figcaption><span class="rv__av" aria-hidden="true">CA</span><span class="rv__who"><b>Carlos A.</b><span>Vitória da Conquista – BA</span></span></figcaption>
+          </figure>
+        </div>
+        <div class="marquee__track marquee__track--rev" data-marquee-track>
+          <figure class="rv">
+            <div class="rv__top"><svg class="rv__stars" viewBox="0 0 108 20" role="img" aria-label="5 de 5 estrelas"><g transform="translate(0 0)"><path d="M10 1.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.5 7.7l5.9-.9z"/></g><g transform="translate(22 0)"><path d="M10 1.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.5 7.7l5.9-.9z"/></g><g transform="translate(44 0)"><path d="M10 1.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.5 7.7l5.9-.9z"/></g><g transform="translate(66 0)"><path d="M10 1.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.5 7.7l5.9-.9z"/></g><g transform="translate(88 0)"><path d="M10 1.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.5 7.7l5.9-.9z"/></g></svg><span class="rv__trip">Grupo · Veneza</span></div>
+            <blockquote>Viajar em grupo com organização de verdade faz toda a diferença. Horários, ingressos e guias: tudo pronto e bem explicado.</blockquote>
+            <figcaption><span class="rv__av" aria-hidden="true">AL</span><span class="rv__who"><b>Ana Luísa R.</b><span>Salvador – BA</span></span></figcaption>
+          </figure>
+          <figure class="rv rv--navy">
+            <div class="rv__top"><svg class="rv__stars" viewBox="0 0 108 20" role="img" aria-label="5 de 5 estrelas"><g transform="translate(0 0)"><path d="M10 1.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.5 7.7l5.9-.9z"/></g><g transform="translate(22 0)"><path d="M10 1.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.5 7.7l5.9-.9z"/></g><g transform="translate(44 0)"><path d="M10 1.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.5 7.7l5.9-.9z"/></g><g transform="translate(66 0)"><path d="M10 1.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.5 7.7l5.9-.9z"/></g><g transform="translate(88 0)"><path d="M10 1.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.5 7.7l5.9-.9z"/></g></svg><span class="rv__trip">Convenção corporativa</span></div>
+            <blockquote>Do credenciamento ao jantar de encerramento, o evento saiu exatamente como planejamos. Profissionalismo do início ao fim.</blockquote>
+            <figcaption><span class="rv__av" aria-hidden="true">TS</span><span class="rv__who"><b>Thiago S.</b><span>Gerente comercial · Recife – PE</span></span></figcaption>
+          </figure>
+          <figure class="rv">
+            <div class="rv__top"><svg class="rv__stars" viewBox="0 0 108 20" role="img" aria-label="5 de 5 estrelas"><g transform="translate(0 0)"><path d="M10 1.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.5 7.7l5.9-.9z"/></g><g transform="translate(22 0)"><path d="M10 1.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.5 7.7l5.9-.9z"/></g><g transform="translate(44 0)"><path d="M10 1.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.5 7.7l5.9-.9z"/></g><g transform="translate(66 0)"><path d="M10 1.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.5 7.7l5.9-.9z"/></g><g transform="translate(88 0)"><path d="M10 1.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.5 7.7l5.9-.9z"/></g></svg><span class="rv__trip">Capadócia</span></div>
+            <blockquote>Ver os balões ao amanhecer era um sonho antigo. A HPB montou tudo do jeito que eu imaginava e ainda conseguiu me surpreender.</blockquote>
+            <figcaption><span class="rv__av" aria-hidden="true">PN</span><span class="rv__who"><b>Patrícia N.</b><span>Aracaju – SE</span></span></figcaption>
+          </figure>
+          <figure class="rv rv--gold">
+            <div class="rv__top"><svg class="rv__stars" viewBox="0 0 108 20" role="img" aria-label="5 de 5 estrelas"><g transform="translate(0 0)"><path d="M10 1.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.5 7.7l5.9-.9z"/></g><g transform="translate(22 0)"><path d="M10 1.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.5 7.7l5.9-.9z"/></g><g transform="translate(44 0)"><path d="M10 1.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.5 7.7l5.9-.9z"/></g><g transform="translate(66 0)"><path d="M10 1.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.5 7.7l5.9-.9z"/></g><g transform="translate(88 0)"><path d="M10 1.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.5 7.7l5.9-.9z"/></g></svg><span class="rv__trip">HPB Collection · Santorini</span></div>
+            <blockquote>Privacidade, hospedagem impecável e um concierge que antecipava o que a gente queria. Um nível de cuidado raro.</blockquote>
+            <figcaption><span class="rv__av" aria-hidden="true">GL</span><span class="rv__who"><b>Gustavo e Lara</b><span>Salvador – BA</span></span></figcaption>
+          </figure>
+          <figure class="rv">
+            <div class="rv__top"><svg class="rv__stars" viewBox="0 0 108 20" role="img" aria-label="5 de 5 estrelas"><g transform="translate(0 0)"><path d="M10 1.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.5 7.7l5.9-.9z"/></g><g transform="translate(22 0)"><path d="M10 1.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.5 7.7l5.9-.9z"/></g><g transform="translate(44 0)"><path d="M10 1.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.5 7.7l5.9-.9z"/></g><g transform="translate(66 0)"><path d="M10 1.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.5 7.7l5.9-.9z"/></g><g transform="translate(88 0)"><path d="M10 1.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.5 7.7l5.9-.9z"/></g></svg><span class="rv__trip">Família · Madrid</span></div>
+            <blockquote>Primeira viagem internacional dos meus pais, e eles voltaram encantados. Eu me senti segura do começo ao fim.</blockquote>
+            <figcaption><span class="rv__av" aria-hidden="true">RF</span><span class="rv__who"><b>Renata F.</b><span>Camaçari – BA</span></span></figcaption>
+          </figure>
+          <figure class="rv">
+            <div class="rv__top"><svg class="rv__stars" viewBox="0 0 108 20" role="img" aria-label="5 de 5 estrelas"><g transform="translate(0 0)"><path d="M10 1.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.5 7.7l5.9-.9z"/></g><g transform="translate(22 0)"><path d="M10 1.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.5 7.7l5.9-.9z"/></g><g transform="translate(44 0)"><path d="M10 1.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.5 7.7l5.9-.9z"/></g><g transform="translate(66 0)"><path d="M10 1.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.5 7.7l5.9-.9z"/></g><g transform="translate(88 0)"><path d="M10 1.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.5 7.7l5.9-.9z"/></g></svg><span class="rv__trip">Congresso nacional</span></div>
+            <blockquote>Gestão das viagens de muitos participantes sem dor de cabeça. Comunicação clara e equipe presente o tempo todo.</blockquote>
+            <figcaption><span class="rv__av" aria-hidden="true">MV</span><span class="rv__who"><b>Marcos V.</b><span>Coordenador de eventos · Salvador – BA</span></span></figcaption>
+          </figure>
+          <a class="rv rv--cta" data-wa="Olá, equipe HPB! Quero deixar a minha avaliação da viagem com vocês.">
+            <span class="rv__ico"><!--icon:message-circle-heart--></span>
+            <p class="rv__k">Viajou com a HPB?</p>
+            <p>Conte como foi a sua experiência. A sua avaliação ajuda outros viajantes.</p>
+            <span class="rv__go">Deixar minha avaliação <!--icon:arrow-up-right--></span>
+          </a>
+        </div>
+      </div>
+    </section>
 
-        <div class="manifesto">
-          <figure class="manifesto__photo slant" data-reveal="clip"><img data-img="manifesto" sizes="(max-width: 900px) 70vw, 400px" alt="Amigos com malas conversando em uma rua antes da viagem"></figure>
-          <div class="manifesto__copy">
-            <p class="manifesto__a" data-reveal>Experiências bem construídas não acontecem por acaso.</p>
-            <p class="manifesto__b" data-reveal>Elas são <b>pensadas, estruturadas e executadas</b> com <em>intenção, estratégia e precisão.</em></p>
-          </div>
+    <!-- ============ MANIFESTO ============ -->
+    <section class="manifest has-orn">
+      <!--orn:gancho class="orn--man"-->
+      <div class="wrap manifesto">
+        <div class="manifesto__collage">
+          <figure class="mc mc--a slant" data-reveal="clip"><img data-img="westin-2" sizes="(max-width: 980px) 50vw, 280px" alt="Grupo HPB em jantar no resort The Westin Porto de Galinhas" style="object-position: 50% 70%"></figure>
+          <figure class="mc mc--b slant slant--rev" data-reveal="clip" style="--d: 120ms"><img data-img="veneza-2" sizes="(max-width: 980px) 50vw, 300px" alt="Grande Canal de Veneza visto em viagem HPB"></figure>
+          <figure class="mc mc--c" data-reveal="clip" style="--d: 220ms"><img data-img="apae-1" sizes="(max-width: 980px) 50vw, 260px" alt="Equipe HPB com participantes vestidos de baianas no Congresso das APAEs" style="object-position: 50% 30%"></figure>
+          <span class="mc__tag" data-reveal style="--d: 400ms"><span class="pulse" aria-hidden="true"></span>Fotos reais de viagens HPB</span>
+        </div>
+        <div class="manifesto__copy">
+          <p class="kicker" data-reveal>Manifesto</p>
+          <p class="manifesto__a" data-reveal>Experiências bem construídas não acontecem por acaso.</p>
+          <p class="manifesto__b" data-reveal>Elas são <b>pensadas, estruturadas e executadas</b> com <em>intenção, estratégia e precisão.</em></p>
+          <a class="btn btn--solid" data-reveal data-wa="Olá, equipe HPB! Quero desenhar uma experiência com vocês.">Desenhar minha experiência <!--icon:arrow-up-right--></a>
         </div>
       </div>
     </section>

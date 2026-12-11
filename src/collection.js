@@ -86,42 +86,6 @@ if (plane && !reduce) {
   })
 }
 
-/* ---------------- oferta: imagem que acompanha o cursor ---------------- */
-const list = document.querySelector('[data-offer]')
-const float = document.querySelector('[data-offer-float]')
-if (list && float && window.matchMedia('(hover: hover) and (pointer: fine)').matches) {
-  const imgs = [...float.querySelectorAll('img')]
-  let tx = 0, ty = 0, x = 0, y = 0, vis = false, raf = 0
-  const loop = () => {
-    x += (tx - x) * 0.14
-    y += (ty - y) * 0.14
-    const rot = Math.max(-8, Math.min(8, (tx - x) * 0.05))
-    float.style.transform = `translate3d(${x}px, ${y}px, 0) translate(-50%, -50%) rotate(${rot}deg) scale(${vis ? 1 : 0.9})`
-    if (vis || Math.abs(tx - x) > 0.5) raf = requestAnimationFrame(loop)
-    else raf = 0
-  }
-  const kick = () => { if (!raf) raf = requestAnimationFrame(loop) }
-  list.addEventListener('pointermove', (e) => {
-    tx = e.clientX + 40
-    ty = e.clientY
-    if (!vis) { x = tx; y = ty }
-    kick()
-  })
-  list.querySelectorAll('li').forEach((li) =>
-    li.addEventListener('pointerenter', () => {
-      imgs.forEach((im) => im.classList.toggle('is-on', im.dataset.k === li.dataset.pic))
-      vis = true
-      float.classList.add('is-on')
-      kick()
-    }),
-  )
-  list.addEventListener('pointerleave', () => {
-    vis = false
-    float.classList.remove('is-on')
-    kick()
-  })
-}
-
 /* ---------------- destinos: rolagem vertical vira horizontal ---------------- */
 const hs = document.querySelector('[data-hscroll]')
 const track = document.querySelector('[data-htrack]')

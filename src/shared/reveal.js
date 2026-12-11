@@ -9,10 +9,22 @@ export function initReveal(root = document) {
     })
   })
   const els = root.querySelectorAll('[data-reveal]')
+  const orns = root.querySelectorAll('.orn')
   if (!('IntersectionObserver' in window)) {
     els.forEach((el) => el.classList.add('is-in'))
+    orns.forEach((el) => el.classList.add('is-in'))
     return
   }
+  // fitas ornamentais: desenham quando boa parte delas entra na tela
+  const ornIO = new IntersectionObserver(
+    (entries) => entries.forEach((e) => {
+      if (!e.isIntersecting) return
+      e.target.classList.add('is-in')
+      ornIO.unobserve(e.target)
+    }),
+    { threshold: 0.3 },
+  )
+  orns.forEach((el) => ornIO.observe(el))
   // Elementos com clip-path totalmente fechado não "intersectam" para o observer:
   // nesses casos observamos o pai (sem recorte) e revelamos o filho.
   const proxy = new Map()

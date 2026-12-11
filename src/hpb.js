@@ -126,40 +126,46 @@ const navIO = new IntersectionObserver(
 )
 sections.forEach((s) => navIO.observe(s))
 
-/* ---------------- propósito: palavras acendem com a rolagem ---------------- */
-const fill = document.querySelector('[data-fill]')
-if (fill) {
-  const ws = []
-  const walk = (node) =>
-    [...node.childNodes].forEach((n) => {
-      if (n.nodeType === 3) {
-        const frag = document.createDocumentFragment()
-        n.textContent.split(/(\s+)/).forEach((part) => {
-          if (!part) return
-          if (/^\s+$/.test(part)) return frag.appendChild(document.createTextNode(part))
-          const s = document.createElement('span')
-          s.className = 'fw'
-          s.textContent = part
-          frag.appendChild(s)
-          ws.push(s)
-        })
-        n.replaceWith(frag)
-      } else walk(n)
-    })
-  walk(fill)
-  if (reduce) ws.forEach((w) => w.classList.add('on'))
-  else
-    scroll(
-      (p) => {
-        const n = Math.round(p * ws.length * 1.08)
-        ws.forEach((w, i) => w.classList.toggle('on', i < n))
-      },
-      { target: fill, offset: ['start 0.85', 'end 0.45'] },
-    )
-  const star = document.querySelector('.purpose__star')
+/* ---------------- propósito: palco fixado, uma ideia por vez ---------------- */
+const purpose = document.querySelector('[data-purpose]')
+if (purpose) {
+  const items = [...purpose.querySelectorAll('.purpose__list li')]
+  const pics = [...purpose.querySelectorAll('.purpose__frame img')]
+  const cap = purpose.querySelector('[data-purpose-cap]')
+  const bar = purpose.querySelector('[data-purpose-bar]')
+  const CAPS = ['Itália · grupo HPB em Milão', 'Congresso Nacional das APAEs · agência oficial', 'França · grupo HPB em Versalhes']
+  const desk = window.matchMedia('(min-width: 981px)')
+  let cur = 0
+  const set = (i) => {
+    if (i === cur) return
+    cur = i
+    items.forEach((li, k) => li.classList.toggle('is-on', k === i))
+    pics.forEach((im, k) => im.classList.toggle('is-on', k === i))
+    if (cap) {
+      cap.textContent = CAPS[i]
+      if (!reduce) animate(cap, { opacity: [0, 1], transform: ['translateY(6px)', 'translateY(0px)'] }, { duration: 0.5, ease: EASE })
+    }
+  }
+  const mode = () => {
+    const pin = desk.matches && !reduce
+    purpose.classList.toggle('is-pinned', pin)
+    if (!pin) items.forEach((li) => li.classList.add('is-on'))
+    else items.forEach((li, k) => li.classList.toggle('is-on', k === cur))
+  }
+  mode()
+  desk.addEventListener?.('change', mode)
+  scroll(
+    (p) => {
+      if (!purpose.classList.contains('is-pinned')) return
+      set(Math.min(items.length - 1, Math.floor(p * items.length * 1.05)))
+      if (bar) bar.style.transform = `scaleX(${p})`
+    },
+    { target: purpose, offset: ['start start', 'end end'] },
+  )
+  const star = purpose.querySelector('.purpose__star')
   if (star && !reduce)
     scroll(animate(star, { transform: ['rotate(0deg) scale(0.9)', 'rotate(90deg) scale(1.05)'] }, { ease: 'linear' }), {
-      target: document.querySelector('.purpose'),
+      target: purpose,
       offset: ['start end', 'end start'],
     })
 }
@@ -299,6 +305,20 @@ if (casesUI) {
     if (!fwd && !back) return
     e.preventDefault()
     select((cur + (fwd ? 1 : -1) + tabs.length) % tabs.length, true)
+  })
+}
+
+/* ---------------- avaliações: faixas contínuas (conteúdo duplicado para o laço) ---------------- */
+if (!reduce) {
+  document.querySelectorAll('[data-marquee-track]').forEach((track) => {
+    ;[...track.children].forEach((c) => {
+      const k = c.cloneNode(true)
+      k.setAttribute('aria-hidden', 'true')
+      k.querySelectorAll('a, button').forEach((el) => el.setAttribute('tabindex', '-1'))
+      if (k.matches('a')) k.setAttribute('tabindex', '-1')
+      track.appendChild(k)
+    })
+    bindWhatsApp(track)
   })
 }
 
