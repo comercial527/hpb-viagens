@@ -15,7 +15,13 @@
   <meta property="og:image" content="/og-hpb.jpg">
   <meta name="twitter:card" content="summary_large_image">
   <script>
-    try { var p = sessionStorage.getItem('hpb-portal'); if (p === 'light') document.documentElement.classList.add('portal-in') } catch (e) {}
+    try {
+      var h = document.documentElement, p = sessionStorage.getItem('hpb-portal')
+      var nav = performance.getEntriesByType && performance.getEntriesByType('navigation')[0]
+      if (p === 'light') h.classList.add('portal-in')
+      // abertura: a mesma transição recebe quem abre o site (não ao voltar pelo histórico nem com movimento reduzido)
+      else if (!(nav && nav.type === 'back_forward') && !location.hash && !matchMedia('(prefers-reduced-motion: reduce)').matches) h.classList.add('portal-in', 'portal-intro')
+    } catch (e) {}
   </script>
   <script type="application/ld+json">
   {

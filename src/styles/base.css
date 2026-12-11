@@ -62,6 +62,8 @@ button { cursor: pointer; background: none; border: 0; padding: 0; -webkit-tap-h
 .portal--light .portal__mark { color: #091f5b; --acc: #4f9fff; width: min(56vw, 340px); }
 .portal--light .portal__star { color: #4f9fff; }
 
+/* abertura do site: marca e estrela começam ocultas e entram pelo script */
+.portal-intro .portal--in .portal__mark, .portal-intro .portal--in .portal__star { opacity: 0; }
 .portal-in body { overflow: hidden; }
 .portal-leaving body { overflow: hidden; }
 .page { transform-origin: 50% 0; }

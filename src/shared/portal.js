@@ -137,12 +137,36 @@ export async function enterPortal({ onReveal } = {}) {
 
   // espera a imagem do herói decodificar (no máximo 700ms) para revelar algo pronto
   const hero = document.querySelector('[data-hero-img]')
-  await Promise.race([hero?.decode?.().catch(() => {}) ?? Promise.resolve(), wait(700)])
+  const ready = Promise.race([hero?.decode?.().catch(() => {}) ?? Promise.resolve(), wait(700)])
+
+  // abertura do site: a estrela gira até o lugar e a marca surge do desfoque antes da cortina subir
+  if (html.classList.contains('portal-intro') && !reduce()) {
+    const sy = starOffset(portal)
+    star.animate(
+      [
+        { transform: 'translate(0px, 60px) scale(0.2) rotate(-135deg)', opacity: 0 },
+        { transform: 'translate(0px, 20px) scale(1.4) rotate(0deg)', opacity: 1, offset: 0.4 },
+        { transform: `translate(0px, ${sy}px) scale(0.5) rotate(90deg)`, opacity: 1 },
+      ],
+      { duration: 950, easing: EASE_IO, fill: 'both' },
+    )
+    await finished(
+      mark.animate(
+        [
+          { opacity: 0, transform: 'translateY(14px) scale(1.06)', filter: 'blur(12px)' },
+          { opacity: 1, transform: 'translateY(0) scale(1)', filter: 'blur(0px)' },
+        ],
+        { duration: 700, delay: 320, easing: EASE_OUT, fill: 'both' },
+      ),
+    )
+    await wait(260)
+  }
+  await ready
 
   if (reduce()) {
     onReveal?.(0)
     await finished(portal.animate([{ opacity: 1 }, { opacity: 0 }], { duration: 300, fill: 'both' }))
-    html.classList.remove('portal-in')
+    html.classList.remove('portal-in', 'portal-intro')
     return
   }
 
@@ -169,14 +193,14 @@ export async function enterPortal({ onReveal } = {}) {
   })
   setTimeout(() => onReveal?.(380), 300)
   await finished(lift)
-  html.classList.remove('portal-in')
+  html.classList.remove('portal-in', 'portal-intro')
 }
 
 // Voltar pelo histórico (bfcache) não pode encontrar a página coberta.
 window.addEventListener('pageshow', (e) => {
   if (!e.persisted) return
   leave.busy = false
-  document.documentElement.classList.remove('portal-leaving', 'portal-in')
+  document.documentElement.classList.remove('portal-leaving', 'portal-in', 'portal-intro')
   document.querySelectorAll('.portal').forEach((p) => {
     p.classList.remove('is-active')
     p.getAnimations({ subtree: true }).forEach((a) => a.cancel())
