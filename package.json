@@ -1,0 +1,23 @@
+{
+  "name": "hpb-viagens",
+  "version": "1.0.0",
+  "description": "Site da HPB Viagens e da linha HPB Collection",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "^6.4.6"
+  },
+  "dependencies": {
+    "@fontsource-variable/archivo": "^5.3.1",
+    "@fontsource-variable/bodoni-moda": "^5.3.1",
+    "@fontsource-variable/jost": "^5.3.1",
+    "@fontsource/poppins": "^5.3.1",
+    "lucide-static": "^1.90.0",
+    "motion": "^15.0.2"
+  },
+  "private": true,
+  "type": "module"
+}
